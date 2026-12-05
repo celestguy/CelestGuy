@@ -28,7 +28,11 @@ This is the place for advanced personal projects and/or backups of libs/apps I u
 
 You can email me or text me on [Matrix](https://matrix.to/#/@celest_guy:matrix.org).
 
+I'll change my matrix address soon.
+
 I'm also on Discord, but as I mentioned earlier, I prefer free and open-source software.
+
+You can find other way to contact me on my website.
 
 ## Final words
 
